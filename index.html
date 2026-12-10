@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bestemming X v2</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="bestemming-x.jpg"
+alt="Bestemming X"
+class="logo">
+
+<div class="header-text">
+<h1>BESTEMMING X</h1>
+<p>Het geografische raadspel</p>
+</div>
+
+</header>
+<section
+    id="winnerScreen"
+    class="panel hidden">
+
+    <h2>🏆 Finale</h2>
+
+    <div id="winnerContent"></div>
+
+    <button id="nextReveal">
+        Volgende
+    </button>
+
+</section>
+<main>
+
+<section class="panel" id="setupScreen">
+
+    <h2>Spel opzetten</h2>
+
+    <input
+    id="playerName"
+    placeholder="Naam speler">
+
+    <button id="addPlayer">
+        Speler toevoegen
+    </button>
+
+    <div id="playerList"></div>
+
+    <hr>
+
+    <input
+    id="destinationSearch"
+    placeholder="Zoek geheime bestemming">
+
+    <button id="searchDestination">
+        Bestemming zoeken
+    </button>
+
+    <div id="destinationResults"></div>
+
+    <button
+    id="startGame"
+    disabled>
+        Start spel
+    </button>
+
+<button id="loadGameBtn">
+📂 Opgeslagen spel laden
+</button>
+
+</section>
+
+<section
+id="gameScreen"
+class="panel hidden">
+
+<div id="roundInfo"></div>
+
+<div id="playerTurn"></div>
+
+<div id="map"></div>
+
+<button
+id="confirmGuess"
+disabled>
+Bevestig gok
+</button>
+
+</section>
+<section
+    id="passScreen"
+    class="panel hidden">
+
+    <h2>🎮 Geef het toestel door</h2>
+
+    <p id="nextPlayerName"></p>
+
+    <button id="continueTurn">
+        Klaar
+    </button>
+
+</section>
+
+<section
+    id="resultsScreen"
+    class="panel hidden">
+
+    <h2>🏆 Eindklassement</h2>
+
+<div id="finalResults"></div>
+
+<button id="nextRevealBtn">
+🎯 Toon volgende speler
+</button>
+
+<div id="winnerBanner"></div>
+
+<div id="destinationReveal"></div>
+  
+<button id="newGameBtn">
+        🔄 Nieuw spel
+    </button>
+    
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
