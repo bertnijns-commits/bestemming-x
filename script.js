@@ -1081,3 +1081,55 @@ console.log(
 );
 
 console.log("EINDE SCRIPT BEREIKT");
+const introScreen =
+document.getElementById(
+    "introScreen"
+);
+
+const startIntroBtn =
+document.getElementById(
+    "startIntroBtn"
+);
+
+const introVideo =
+document.getElementById(
+    "introVideo"
+);
+
+if(startIntroBtn){
+
+    startIntroBtn.addEventListener(
+        "click",
+        () => {
+
+            startIntroBtn.style.display =
+                "none";
+
+            introVideo.style.display =
+                "block";
+
+            introVideo.play();
+
+        }
+    );
+
+}
+
+if(introVideo){
+
+    introVideo.addEventListener(
+        "ended",
+        () => {
+
+            introScreen.style.display =
+                "none";
+
+            document
+            .getElementById("setupScreen")
+            .style.display =
+                "block";
+
+        }
+    );
+
+}

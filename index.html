@@ -15,7 +15,28 @@ href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 </head>
 
 <body>
+<div id="introScreen">
 
+    <button id="startIntroBtn">
+        ▶ Start Bestemming X
+    </button>
+
+    <video
+        id="introVideo"
+        style="display:none;"
+        width="100%"
+    >
+        <source src="BestemmingX-intro.mp4" type="video/mp4">
+    </video>
+
+    <button
+        id="continueBtn"
+        style="display:none;"
+    >
+        ➜ Verder naar het spel
+    </button>
+
+</div>
 <header>
 
 <img src="bestemming-x.jpg"
@@ -43,7 +64,10 @@ class="logo">
 </section>
 <main>
 
-<section class="panel" id="setupScreen">
+<section
+    class="panel"
+    id="setupScreen"
+    style="display:none;">
 
     <h2>Spel opzetten</h2>
 
@@ -126,7 +150,7 @@ Bevestig gok
 
 <div id="winnerBanner"></div>
 
-<div id="destinationReveal"></div>
+<div id="destinationReveal"></div>b
   
 <button id="newGameBtn">
         🔄 Nieuw spel
